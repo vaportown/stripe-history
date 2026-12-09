@@ -180,9 +180,8 @@ It proves a real resources-recipe edit through a fresh complete generation,
 owned server replacement, and explicit browser reload. It also injects an
 invalid recipe, checks that the last successful server and CSS remain intact,
 and verifies bounded server/browser cleanup. It does not edit the working
-checkout or submit a newsletter or payment form. On managed Hraness hosts, run installs,
-full builds, and this complete browser command through the host scheduler and
-the repository resource scheduler; the preview/browser flow has one owner.
+checkout or submit a newsletter or payment form. Run installs, full builds, and this complete browser command through the
+repository resource scheduler; the preview/browser flow has one owner.
 
 The footer resources, orientation, timeline/filter/year, and event/fact/source
 slots use product-owned StyleX, and shared packages participate in one compiled

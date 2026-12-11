@@ -25,7 +25,7 @@ test("uses the self-hosted Nebula Sans default for text and headings while retai
   expect(packageJson.dependencies).not.toHaveProperty("@hraness/site-footer");
   expect(packageJson.dependencies).toMatchObject({
     "@hraness/ui": "https://github.com/hraness/ui/releases/download/v0.5.26/hraness-ui-0.5.26.tgz",
-    "@hraness/web-discovery": "github:hraness/web-discovery#v0.14.0",
+    "@hraness/web-discovery": "github:vaportown/web-discovery#v0.14.0",
   });
   expect(layout).toContain('import "@hraness/ui/compiler-foundation.css";');
   expect(layout).toContain('import "../support/hraness/foundation.css";');

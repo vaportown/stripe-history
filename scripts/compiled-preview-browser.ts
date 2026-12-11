@@ -16,7 +16,7 @@ import { proveCompiledEvents } from "./compiled-preview-events.ts";
 import { malformedRecipeSuffix, previewCompleteIdentity, proveMalformedPreviewAttempt } from "./compiled-preview-failure.ts";
 
 // Real product edit -> complete build -> owned restart -> manual refresh.
-// Run the entire canary through both host/browser and repository schedulers.
+// Run the entire canary through the repository resource scheduler.
 type Event = Record<string, unknown> & { kind: string };
 const hash = (bytes: Uint8Array | string) => createHash("sha256").update(bytes).digest("hex");
 const root = await realpath(process.cwd());

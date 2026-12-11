@@ -219,7 +219,7 @@ Corrections, additional primary sources, and focused improvements are welcome. T
 
 Stripe History is not affiliated with, endorsed by, or operated by Stripe, Inc. Stripe names and trademarks belong to their respective owners.
 
-Every event in this timeline links to its sources and the data behind the site is open YAML you can download, which is the design every Hraness project shares: work leaves a record anyone can check. [The thread through hraness](https://hraness.com/writing/the-thread-through-hraness) follows that design across the projects, and the [ALGAL vision](https://algal.computer/docs/vision/) states the bet behind it.
+Every event in this timeline links to its sources and the data behind the site is open YAML you can download, which is the design every [Hraness](https://hraness.com/) project shares: work leaves a record anyone can check.
 
 ## License
 
@@ -234,6 +234,6 @@ The product name, description, hero, and marketing headings live in `app/product
 
 ## Appearance and type
 
-`support/hraness/` holds the palette, type, plain-site, header, and Lantern foundation the site renders, with the self-hosted Nebula Sans and Geist Mono fonts and their licences. It began as a copy of the retired `@hraness/design-kit` v0.36.3 and is maintained here. `support/theme.tsx` and `browser/theme-bootstrap.ts` share one palette controller, so the bootstrap and the appearance menu always agree.
+`support/hraness/` holds the palette, type, plain-site, header, and Lantern foundation the site renders, with the self-hosted Nebula Sans and Geist Mono fonts and their licences. It began as a copy of the retired `@hraness/design-kit` v0.36.3 and is maintained here. `support/theme.tsx` and `browser/theme-bootstrap.ts` share one palette controller, so the bootstrap and the appearance menu always agree. Site icon and favicon specifications are documented in [docs/brand-assets.md](./docs/brand-assets.md).
 
 The appearance menu, the last control in the header, offers the Catppuccin, Gruvbox, Rosé Pine, Tokyo Night, and Paper palettes, each in Light, Dark, or System mode. Paper, the default, uses the site's own tuned colours; each other palette recolours the whole page. The choice stays in the browser. hraness.com is served from the same origin and reads the same two keys: `hraness-design-palette-v1` holds the palette and mode, and `hraness-theme` holds the mode alone when it is Light or Dark. A light or dark choice saved under `stripe-history-theme-v1` before palettes existed applies until a newer choice is saved.

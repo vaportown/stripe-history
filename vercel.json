@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "build": { "env": { "NEXT_ENABLE_ADAPTER": "0" } },
   "rewrites": [
     { "source": "/stripe.rsc", "destination": "/stripe/index.rsc" }
   ]

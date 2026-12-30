@@ -1,4 +1,4 @@
-Stripe History heading face (shared with Sponge and Yaptake): Funnel Display (variable, weights 300-700).
+Stripe History heading face (shared with Sponge and VaporCut): Funnel Display (variable, weights 300-700).
 
 Upstream: https://github.com/google/fonts (ofl/funneldisplay), from https://github.com/Dicotype/Funnel
 Revision: f788e4777244983204dfd364d6dca2a1fab7d6b8
